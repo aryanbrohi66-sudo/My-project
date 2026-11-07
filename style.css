@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navbar{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    align-items: center;
+position: fixed;
+top: 0;
+width: 100%;
+}
+.logo{
+    color: white;
+
+}
+.logo span{
+    color:  red;
+}
+.navlinks{
+    display: flex;
+    gap: 20px;
+}
+.navlinks a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.navlinks a:hover{
+    color: rgb(8, 43, 217);
+}
+
+.clickorder{
+    background-color: red;
+border-radius: 20px;
+padding: 10px;
+}
+.clickorder a{
+color: white;
+text-decoration: none;
+font-weight: bold;
+font-size: 20px;
+}
+.clickorder a:hover{
+    color: rgb(53, 3, 253);
+}
+.navlinks a.active {
+    background-color: red;
+    border-radius: 20px;
+}
+.Main{
+    background-image:url("background.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.maincontent{
+    padding-top: 200px;
+    padding-left: 50px;
+}
+.maincontent h3{
+    color: red;
+    padding-bottom: 10px;
+
+}
+.maincontent h1{
+    font-size: 50px;
+}
+.maincontent .htwo{
+    color: red;
+    font-weight: bold;
+}
+.maincontent p{
+    width: 300px;
+    padding-top: 10px;
+font-weight: bold;
+}
+.button button{
+    display: block;
+    font-size: 20px;
+    padding: 5px 25px;
+    border-radius: 50px;
+    margin-top: 10px;
+    margin-left: 50px;
+    background-color: red;
+    font-weight: bold;
+    color: white;
+
+}
+.maintwocontent{
+    text-align: center;
+    padding-top: 10px;  
+    padding-bottom: 10px;
+}
+.maintwocontent h2{
+    font-size: 35px;
+}
+.maintwocontent span{
+    color: red;
+    
+}
+.maintwocontent p{
+    font-weight: bold;
+}
+.card{
+    background-color: white;
+    align-items: center;
+    border-radius: 30px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    
+}
+.card img{
+    height: 300px;
+    width:100%;
+    border-radius: 30px;
+    
+}
+.card button{
+    font-size: 20px;
+height: 30px;
+width: 200px;
+    margin-bottom: 10px;
+    border-radius: 50px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    padding: 20px;
+}
+.footer{
+    background-color: black;
+    text-align: center;
+    color: white;
+}

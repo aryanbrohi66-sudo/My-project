@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navbar{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    align-items: center;
+position: fixed;
+top: 0;
+width: 100%;
+}
+.logo{
+    color: white;
+
+}
+.logo span{
+    color:  red;
+}
+.navlinks{
+    display: flex;
+    gap: 20px;
+}
+.navlinks a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.navlinks a:hover{
+    color: rgb(8, 43, 217);
+}
+
+.clickorder{
+    background-color: red;
+border-radius: 20px;
+padding: 10px;
+}
+.clickorder a{
+color: white;
+text-decoration: none;
+font-weight: bold;
+font-size: 20px;
+}
+.clickorder a:hover{
+    color: rgb(53, 3, 253);
+}
+.navlinks a.active {
+    background-color: red;
+    border-radius: 20px;
+}
+.main{
+    background-image: url('menuback.jpeg');
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+}
